@@ -1,0 +1,76 @@
+TechMart Product Catalog
+=========================
+
+This catalog lists currently available products sold by TechMart, including key specifications, pricing, and availability status. All prices are in USD. Availability is subject to change. Customers should check the TechMart website for the most up-to-date stock information.
+
+---
+
+PRODUCT 1: TechMart Pro Buds X1 — Wireless Earbuds
+----------------------------------------------------
+Price: $79.99
+Availability: In Stock
+
+The TechMart Pro Buds X1 are premium true-wireless earbuds designed for all-day wear and high-fidelity audio performance. They feature Bluetooth 5.3 connectivity for a stable, low-latency connection with a range of up to 10 meters. The earbuds deliver up to 8 hours of continuous playback on a single charge, and the included charging case provides an additional 22 hours, bringing total battery life to 30 hours. The Pro Buds X1 carry an IPX5 water resistance rating, making them suitable for workouts and light rain. They include passive noise isolation, touch controls on each earbud, and a built-in microphone array with noise-cancelling technology for clearer calls. The earbuds are compatible with both Android and iOS devices and support multipoint pairing, allowing simultaneous connection to two devices. Three ear tip sizes (small, medium, large) are included. Color options: Midnight Black, Arctic White.
+
+---
+
+PRODUCT 2: ErgoLift Pro — Adjustable Laptop Stand
+---------------------------------------------------
+Price: $49.99
+Availability: In Stock
+
+The ErgoLift Pro is a premium aluminum laptop stand designed to improve posture and reduce neck strain during extended work sessions. Constructed from aerospace-grade aluminum alloy, it supports laptops from 10 to 17 inches and holds up to 22 lbs (10 kg). The viewing angle is fully adjustable between 15 and 45 degrees, with a smooth hinge mechanism that locks securely at any position. The stand features a foldable, space-saving design that collapses flat for easy transport in a laptop bag. Non-slip silicone pads on the base and tray prevent sliding and protect laptop surfaces from scratches. The ErgoLift Pro is compatible with MacBook, Dell XPS, Lenovo ThinkPad, HP Spectre, and virtually all other laptop models. The stand does not include a built-in USB hub. Color options: Space Gray, Silver.
+
+---
+
+PRODUCT 3: HubMax 7-in-1 — USB-C Hub
+--------------------------------------
+Price: $39.99
+Availability: In Stock
+
+The HubMax 7-in-1 USB-C Hub expands a single USB-C port into seven versatile connections. Ports included: one HDMI 2.0 output (supports 4K resolution at 60 Hz), one USB-C Power Delivery (PD) pass-through port at up to 100W for laptop charging, three USB-A 3.0 ports (each delivering up to 5 Gbps data transfer speeds), one SD card slot, and one microSD card slot. The hub is plug-and-play with no drivers required and is compatible with Windows, macOS, iPadOS, and ChromeOS. The aluminum housing provides passive heat dissipation to maintain stable performance under load. The attached USB-C cable is 6 inches long to minimize desk clutter. Note: simultaneous use of the HDMI port and 4K output may reduce USB-A data speeds on some host devices. Weight: 65g.
+
+---
+
+PRODUCT 4: TypeForce TKL — Mechanical Keyboard
+-----------------------------------------------
+Price: $129.99
+Availability: In Stock
+
+The TypeForce TKL is a tenkeyless (TKL) mechanical keyboard built for typists and gamers who want a compact layout without sacrificing key feel. It uses genuine Cherry MX Red linear switches, which are known for their smooth, light actuation (45g force) and absence of tactile bump, making them ideal for fast typing and gaming. The keyboard features per-key RGB backlighting with 16.7 million color options and 18 built-in lighting effects, all configurable via an onboard key combination without requiring software. The full aluminum top case provides rigidity and a premium feel. The TypeForce TKL connects via a detachable braided USB-C cable (USB-A adapter included) and does not support wireless operation. N-key rollover (NKRO) and anti-ghosting are enabled by default. Keycap material: doubleshot PBT with shine-through legends. Compatible with Windows and macOS. Dimensions: 356 x 127 x 38 mm. Weight: 720g.
+
+---
+
+PRODUCT 5: ClearView HD Pro — USB Webcam
+-----------------------------------------
+Price: $89.99
+Availability: In Stock
+
+The ClearView HD Pro is a 1080p full HD USB webcam with a 60 frames-per-second capture rate, delivering smooth, blur-free video for video calls, streaming, and content creation. The webcam features a built-in ring light with three adjustable brightness levels and two color temperature settings (warm and cool) to ensure flattering, even illumination regardless of ambient lighting conditions. The autofocus system uses continuous face-tracking to keep the subject sharp even during movement. A dual omnidirectional microphone array with background noise reduction is integrated into the unit, eliminating the need for a separate microphone for most use cases. The ClearView HD Pro mounts on any monitor or laptop screen via an adjustable clip and also includes a standard tripod thread (1/4-inch). Compatible with Windows 10/11, macOS 12+, and most video conferencing apps including Zoom, Teams, and Google Meet. Plug-and-play via USB-A; no drivers required.
+
+---
+
+PRODUCT 6: PowerCore 20000 — Portable Power Bank
+--------------------------------------------------
+Price: $59.99
+Availability: Low Stock
+
+The PowerCore 20000 is a high-capacity portable power bank with a 20,000 mAh lithium-polymer battery, capable of charging a modern smartphone approximately 4–5 times on a single charge. It features a USB-C Power Delivery output port at up to 65W, sufficient to fast-charge compatible laptops, tablets, and smartphones. Two additional USB-A output ports support simultaneous charging at up to 18W each via Quick Charge 3.0. The power bank itself recharges via USB-C at up to 45W input, reaching full capacity from empty in approximately 4 hours. A small LED indicator panel displays the remaining charge level in 25% increments. The PowerCore 20000 is airline carry-on compliant (under 100Wh). Note: current stock is low. Customers are encouraged to order promptly to avoid stockouts. Dimensions: 155 x 75 x 21 mm. Weight: 440g.
+
+---
+
+PRODUCT 7: SmartPlug Mini — Wi-Fi Smart Outlet Plug
+----------------------------------------------------
+Price: $24.99
+Availability: In Stock
+
+The SmartPlug Mini is a compact Wi-Fi enabled smart outlet plug that allows customers to control any plugged-in device remotely via the TechMart Home app (iOS and Android). It supports voice control through Amazon Alexa, Google Assistant, and Apple HomeKit (Siri), enabling hands-free on/off commands. The built-in energy monitoring feature tracks real-time and historical power consumption in watts and kilowatt-hours, helping customers identify energy-hungry appliances and reduce electricity costs. The SmartPlug Mini supports scheduling, countdown timers, and automation routines through the app. It operates on 2.4 GHz Wi-Fi (802.11 b/g/n) and does not require a separate hub. The plug occupies only one outlet and leaves the second outlet on a standard duplex receptacle fully accessible. Max load: 15A / 1800W. Compatible with standard Type-A outlets (North America).
+
+---
+
+PRODUCT 8: FlexArm Pro — Monitor Arm
+--------------------------------------
+Price: $69.99
+Availability: In Stock
+
+The FlexArm Pro is a full-motion monitor arm designed for single-monitor setups up to 32 inches in screen size. It supports monitors weighing between 2 kg and 10 kg and is compatible with VESA mounting patterns 75x75 mm and 100x100 mm. The arm provides tilt (-45° to +45°), swivel (180°), and rotation (landscape to portrait) adjustments, allowing customers to find their ideal viewing angle with ease. Height adjustment is achieved via a gas spring mechanism, enabling smooth one-finger repositioning. The cable management channel runs along the arm to keep the workspace tidy. The FlexArm Pro attaches to desks up to 80 mm thick via a C-clamp; a grommet mount is also included for through-desk installation. The arm is constructed from die-cast aluminum and has a matte black finish. Maximum extension: 50 cm from the desk mount point. Compatible with most flat-panel monitors that use standard VESA mounting holes.

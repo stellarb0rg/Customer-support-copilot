@@ -1,0 +1,52 @@
+# ============================================================
+# AI Customer Support Copilot — Python Dependencies
+# ============================================================
+# All packages are pinned to exact versions to guarantee
+# reproducible builds across environments.  (Requirement 11.2)
+# ============================================================
+
+# ------------------------------------------------------------
+# API framework
+# ------------------------------------------------------------
+fastapi==0.111.0
+uvicorn[standard]==0.30.1
+python-multipart==0.0.9          # multipart/form-data file uploads (POST /ingest)
+aiofiles==23.2.1                 # async file I/O helpers
+
+# ------------------------------------------------------------
+# Data validation
+# ------------------------------------------------------------
+pydantic==2.7.1
+pydantic-settings==2.3.0         # BaseSettings + .env file support (app/config.py)
+
+# ------------------------------------------------------------
+# LLM orchestration
+# ------------------------------------------------------------
+langchain==0.2.5
+langgraph==0.1.19                # LangGraph StateGraph multi-agent orchestration
+langchain-openai==0.1.14         # LangChain integration for OpenAI models
+openai==1.35.3                   # Official OpenAI Python client
+
+# ------------------------------------------------------------
+# Embeddings & vector store
+# ------------------------------------------------------------
+sentence-transformers==3.0.0     # all-MiniLM-L6-v2 embedder (Requirement 10.1)
+chromadb==0.5.3                  # ChromaDB persistent vector store (Requirement 10.2)
+tiktoken==0.7.0                  # Token counting for chunk splitting (Requirement 6.1)
+
+# ------------------------------------------------------------
+# Frontend
+# ------------------------------------------------------------
+streamlit==1.36.0                # Chat UI (Requirement 9)
+
+# ------------------------------------------------------------
+# HTTP client (testing & frontend → backend calls)
+# ------------------------------------------------------------
+httpx==0.27.0
+
+# ------------------------------------------------------------
+# Testing
+# ------------------------------------------------------------
+pytest==8.2.2
+pytest-asyncio==0.23.7           # async test support for FastAPI endpoint tests
+hypothesis==6.103.4              # property-based testing (design.md Testing Strategy)

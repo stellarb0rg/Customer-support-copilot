@@ -1,0 +1,46 @@
+TechMart Shipping Policy
+=========================
+
+TechMart ships to all 50 U.S. states, U.S. territories, and select international destinations. This document details all available shipping methods, associated costs, delivery timeframes, carrier information, and policies for special situations such as damaged packages and holiday periods.
+
+DOMESTIC SHIPPING OPTIONS
+--------------------------
+
+Standard Shipping
+Orders shipped via Standard Shipping typically arrive within 5–7 business days after the order is confirmed and processed. Processing time is 1 business day for orders placed before 2:00 PM EST on weekdays. Orders placed on weekends or public holidays begin processing the next business day. Standard Shipping is FREE on all orders totaling $50.00 or more before taxes. Orders under $50 are charged a flat rate of $5.99 for Standard Shipping.
+
+Expedited Shipping
+Expedited Shipping delivers within 2–3 business days and costs $12.99 per order, regardless of order value. Expedited Shipping is available on most in-stock items. Items marked "Ships in 3–5 days" or "Pre-order" are not eligible for Expedited Shipping.
+
+Overnight Shipping
+Overnight Shipping guarantees delivery by the next business day when orders are placed before 12:00 PM EST Monday through Thursday. Orders placed on Friday afternoons, weekends, or holidays will be delivered the following Monday or the next business day. Overnight Shipping costs $24.99 per order. Overnight Shipping is not available for oversized items or shipments to Alaska, Hawaii, or U.S. territories.
+
+INTERNATIONAL SHIPPING
+-----------------------
+TechMart ships to select international destinations in Canada, the United Kingdom, Australia, and the European Union. International orders are estimated to arrive within 10–21 business days, depending on the destination country and local customs processing times. The base international shipping rate starts at $29.99. Orders to Canada are typically on the lower end of this range, while shipments to Australia and parts of the EU may incur additional carrier surcharges.
+
+Customs, duties, and import taxes are the sole responsibility of the recipient and are not included in TechMart's shipping charge. TechMart is not responsible for delays caused by customs inspections or holds. TechMart declares accurate product values on all customs forms; falsifying customs declarations is not permitted upon customer request.
+
+CARRIER PARTNERS
+-----------------
+TechMart partners with FedEx, UPS, and USPS to fulfill domestic and international shipments. The carrier assigned to a specific order depends on the destination ZIP code, package size and weight, and available service routes. Customers cannot request a specific carrier; TechMart selects the most efficient and cost-effective option automatically.
+
+TRACKING INFORMATION
+---------------------
+A shipping confirmation email is sent to the address on file as soon as a label is generated. This email includes the carrier name and a tracking number with a direct link to the carrier's tracking page. Tracking information may take up to 4 hours to become active after the label is created. Customers can also track orders by logging into their TechMart account and visiting the Order History section.
+
+P.O. BOX RESTRICTIONS
+-----------------------
+Overnight Shipping and Expedited Shipping via FedEx or UPS cannot be delivered to P.O. boxes. Standard Shipping via USPS is available for P.O. box addresses. If a P.O. box address is entered at checkout with an incompatible shipping method, the checkout process will alert the customer and prompt them to select Standard Shipping or provide a physical address.
+
+DAMAGED PACKAGES
+-----------------
+If a package arrives visibly damaged on the outside, customers should refuse delivery when possible and contact TechMart immediately at support.techmart.com. If damage is discovered after opening the package, customers must report it within 48 hours of the delivery date. Photo evidence of the damage should be submitted through the Help Center. TechMart will arrange a replacement shipment or full refund and will file the carrier claim on the customer's behalf. Do not discard damaged packaging until TechMart confirms a resolution, as carriers may request an inspection.
+
+HOLIDAY SHIPPING DELAYS
+------------------------
+During peak holiday periods (typically November 15 through January 5), all shipping timeframes may be extended by 1–3 additional business days due to high carrier volumes. TechMart will post specific holiday cutoff dates for guaranteed Christmas delivery on the website homepage each year. TechMart is not liable for carrier delays outside its control during peak periods.
+
+LOST PACKAGES
+--------------
+If tracking shows no movement for more than 5 business days on a domestic order, or 15 business days on an international order, customers should contact TechMart support to initiate a lost package investigation. TechMart will work with the carrier to locate the shipment. If confirmed lost, TechMart will reship the order or issue a full refund at the customer's preference.

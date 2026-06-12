@@ -1,0 +1,114 @@
+TechMart Technical Troubleshooting Guide
+=========================================
+
+This guide provides step-by-step solutions to the most common technical issues customers encounter when using the TechMart website and mobile app. Follow the steps in order before contacting live support. If an issue persists after all listed steps, proceed to the Escalation section at the bottom of this guide.
+
+ISSUE: APP OR WEBSITE NOT LOADING
+-----------------------------------
+Symptom: The TechMart website or app shows a blank screen, spinning loader, or fails to display any content.
+
+Step 1 — Check your internet connection: Ensure your device has an active internet connection by opening another website or app. If other sites also fail to load, the issue is with your network, not TechMart. Restart your router or switch to a different Wi-Fi network or mobile data.
+
+Step 2 — Clear your browser cache and cookies: In your browser, go to Settings > Privacy > Clear Browsing Data. Select "Cached images and files" and "Cookies and other site data," then clear. Reload the TechMart website after clearing.
+
+Step 3 — Try a different browser or device: If TechMart loads correctly on another browser or device, the issue is browser-specific. Ensure your browser is updated to its latest version. Supported browsers include Chrome 115+, Firefox 115+, Safari 16+, and Edge 115+.
+
+Step 4 — Reinstall the mobile app: If using the TechMart app, uninstall it from your device, restart the device, then reinstall the latest version from the App Store or Google Play Store.
+
+Step 5 — Check TechMart system status: Visit status.techmart.com to check for any active outages or scheduled maintenance windows that may be affecting the service.
+
+---
+
+ISSUE: LOGIN PROBLEMS
+----------------------
+Symptom: Unable to log in, receiving "incorrect password" or "account not found" errors.
+
+Step 1 — Verify Caps Lock is off: Passwords are case-sensitive. Ensure Caps Lock is not enabled on your keyboard.
+
+Step 2 — Confirm the correct email address: Make sure you are entering the exact email address used when the account was created. Check for typos, especially in the domain portion (e.g., .com vs. .net).
+
+Step 3 — Try an incognito or private browsing window: Browser extensions such as password managers or ad blockers can sometimes interfere with login forms. Open an incognito window (Chrome: Ctrl+Shift+N / Mac: Cmd+Shift+N) and attempt to log in there.
+
+Step 4 — Reset your password: If the above steps do not resolve the issue, click "Forgot Password" on the login page and follow the password reset flow. The reset link is valid for 24 hours. Check your spam folder if the email does not arrive within 5 minutes.
+
+Step 5 — Account lockout: After 5 failed attempts, accounts are locked for 15 minutes. Wait 15 minutes before trying again. If you believe your account has been compromised, contact TechMart Support immediately.
+
+---
+
+ISSUE: CHECKOUT ERRORS
+------------------------
+Symptom: Payment is not being accepted, or an error message appears during checkout.
+
+Step 1 — Verify billing address: The billing address entered at checkout must exactly match the address associated with your credit or debit card as registered with your bank. A single character mismatch can cause a payment decline.
+
+Step 2 — Re-enter your CVV: The CVV (the 3-digit code on the back of Visa/Mastercard, or 4-digit code on the front of Amex) is required for every transaction. Re-enter it carefully.
+
+Step 3 — Contact your bank: Some banks automatically block unfamiliar online transactions as fraud prevention. Contact your card issuer to confirm the transaction is authorized. You may need to whitelist TechMart's payment processor.
+
+Step 4 — Try a different browser: Checkout pages rely on JavaScript. Clear your cache or try completing checkout in a different browser (Chrome or Firefox are recommended).
+
+Step 5 — Use a different payment method: If the original payment method continues to fail, try a different card or use PayPal as an alternative.
+
+---
+
+ISSUE: ORDER NOT SHOWING IN ORDER HISTORY
+-------------------------------------------
+Symptom: You completed a purchase but cannot see the order in "My Account" > "Order History."
+
+Step 1 — Wait 15 minutes: Order records can take up to 15 minutes to propagate to your account after a successful purchase.
+
+Step 2 — Check your email: TechMart sends an order confirmation email immediately after a successful transaction. If you received a confirmation email, the order was placed successfully and should appear in Order History shortly. Check your spam folder if you do not see it in your inbox.
+
+Step 3 — Verify you were logged in: If you checked out as a guest, the order will not appear in Order History. Locate your order using the order number in your confirmation email at techmart.com/order-status.
+
+Step 4 — Confirm the payment was charged: Check your bank or card statement to confirm whether the payment was actually processed. If charged but no order confirmation received, contact TechMart Support with the charge amount and date.
+
+---
+
+ISSUE: PRODUCT NOT RECEIVED
+-----------------------------
+Symptom: The tracking page shows delivery, but the package has not arrived.
+
+Step 1 — Check the tracking status: Log into your account, go to Order History, and click on the order to view the tracking link. Confirm the delivery address shown is correct.
+
+Step 2 — Check with neighbors and building mailrooms: Carriers sometimes leave packages with a neighbor or in a secure parcel locker in apartment buildings or office complexes.
+
+Step 3 — Allow an additional business day: On rare occasions, tracking updates are delayed and carriers mark deliveries before they are physically completed. Wait one additional business day.
+
+Step 4 — Contact TechMart Support: If the package has not arrived within 3 business days of the marked delivery date, contact TechMart Support to initiate a carrier investigation. Provide your order number and tracking number.
+
+---
+
+ERROR CODES REFERENCE
+-----------------------
+
+ERR_001 — Payment Declined
+Your payment method was declined by the card issuer or payment processor. Verify your billing address, CVV, and available balance. If the issue persists, contact your bank or try a different payment method. TechMart does not have visibility into the specific reason a bank declines a charge.
+
+ERR_002 — Session Timeout
+Your login session has expired due to inactivity (sessions expire after 60 minutes of inactivity). Log out fully, then log back in and retry your action. If this error appears immediately after logging in, clear your browser cookies and try again.
+
+ERR_003 — Item Out of Stock at Checkout
+The item in your cart went out of stock between the time it was added to the cart and the time you attempted to check out. Cart holds are not guaranteed. Remove the item from your cart and check the product page for restock notifications. You can click "Notify Me" on the product page to receive an email when stock is replenished.
+
+ERR_004 — Shipping Address Invalid
+The shipping address entered could not be validated by TechMart's address verification system. Double-check the street number, street name, city, state, and ZIP code. If shipping to an apartment or unit, ensure the unit number is included in the address field. If the address is correct and verified by USPS but still failing, contact TechMart Support for manual address override.
+
+---
+
+ESCALATION: WHEN TO CONTACT LIVE SUPPORT
+------------------------------------------
+Contact TechMart Live Support if:
+- You have followed all troubleshooting steps for your issue and it remains unresolved.
+- Your account has been locked or you believe it has been compromised.
+- You were charged but did not receive an order confirmation.
+- Your order is more than 3 business days past its expected delivery date.
+- You received a defective or incorrect item.
+- You are experiencing an error code not listed in this guide.
+
+Live Support Channels:
+- Live Chat: Available at support.techmart.com, Monday–Friday 8 AM–10 PM EST, Saturday–Sunday 9 AM–6 PM EST.
+- Phone: 1-800-TECHMART, same hours as live chat.
+- Email: support@techmart.com — response within 24 business hours.
+
+When contacting support, have your order number, account email address, and a brief description of the issue ready to reduce resolution time.

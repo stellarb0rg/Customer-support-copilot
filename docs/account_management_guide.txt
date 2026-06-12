@@ -1,0 +1,40 @@
+TechMart Account Management Guide
+===================================
+
+This guide covers everything customers need to know about creating, managing, and securing their TechMart account. All account management tasks can be performed at account.techmart.com or through the TechMart mobile app.
+
+ACCOUNT REGISTRATION
+---------------------
+To create a TechMart account, visit account.techmart.com and click "Create Account." You will need to provide a valid email address and choose a password. Passwords must be at least 8 characters long and include at least one uppercase letter, one lowercase letter, one number, and one special character (e.g., !, @, #, $). Passwords are stored using industry-standard hashing and are never stored in plain text.
+
+After submitting the registration form, TechMart will send a verification email to the address you provided. You must click the verification link in that email within 48 hours to activate your account. If the link expires, you can request a new verification email from the login page by clicking "Resend Verification Email." You cannot place orders until your email address is verified.
+
+LOGGING IN
+-----------
+To log in, visit account.techmart.com and enter your registered email address and password. After 5 consecutive failed login attempts, your account will be temporarily locked for 15 minutes as a security precaution. If you believe your account has been compromised, contact TechMart Support immediately to initiate an account security review.
+
+FORGOT PASSWORD FLOW
+---------------------
+If you forget your password, click "Forgot Password" on the login page and enter your registered email address. TechMart will send a password reset link to that address within 5 minutes. The reset link is valid for 24 hours from the time it is sent. Clicking the link will open a secure page where you can set a new password. After successfully resetting your password, all active login sessions will be terminated as a security measure, and you will need to log in again on all devices. If you do not receive the reset email, check your spam or junk folder before requesting another.
+
+EDITING YOUR PROFILE
+---------------------
+To update your profile information, log in and navigate to "My Account" > "Profile Settings." You can update the following fields: full name, email address, phone number, and saved shipping addresses. Changing your email address requires re-verification of the new address before it takes effect. Your previous email address will remain active until the new one is verified. Phone numbers are optional but are used for order delivery notifications via SMS if provided.
+
+You can store up to 5 shipping addresses in your account. One address can be marked as the default and will be pre-selected at checkout. Addresses can be edited or deleted at any time from the Profile Settings page.
+
+PAYMENT METHODS MANAGEMENT
+----------------------------
+TechMart supports saving credit cards, debit cards, and PayPal accounts for faster checkout. To manage payment methods, go to "My Account" > "Payment Methods." You can add a new card by entering the card number, expiration date, CVV, and billing address. TechMart does not store raw card numbers; all payment data is tokenized and handled by TechMart's PCI-compliant payment processor. You can set a default payment method that will be pre-selected at checkout, and you can delete saved payment methods at any time. Deleting a payment method does not affect past orders.
+
+ORDER HISTORY
+--------------
+All orders placed while logged in are accessible under "My Account" > "Order History." Each order entry shows the order number, date placed, items purchased, total amount, payment method used, shipping address, and current order status. Customers can click any order to view full details, download a PDF invoice, or initiate a return if the order is within the return window. Orders placed as a guest (without an account) are not visible in Order History.
+
+TWO-FACTOR AUTHENTICATION (2FA)
+---------------------------------
+TechMart offers optional two-factor authentication to add an extra layer of security to your account. To enable 2FA, go to "My Account" > "Security Settings" > "Two-Factor Authentication." TechMart supports authentication via an authenticator app (such as Google Authenticator or Authy). Scan the QR code displayed with your authenticator app, then enter the 6-digit code generated to confirm setup. Once enabled, every new login from an unrecognized device will require both your password and a 6-digit code from the authenticator app. SMS-based 2FA is not currently available. Recovery codes are provided during setup; store these in a safe place in case you lose access to your authenticator app.
+
+ACCOUNT DELETION
+-----------------
+To permanently delete your TechMart account, send a written request to privacy@techmart.com from your registered email address with the subject line "Account Deletion Request." A support agent will confirm your identity and process the request. Once confirmed, your account enters a 30-day grace period during which you can cancel the deletion by contacting support. After the 30-day period, your account and all associated personal data (profile info, saved addresses, payment tokens, and order data) will be permanently deleted from TechMart's systems in compliance with applicable privacy laws. Note: order records may be retained for legal and tax compliance purposes in an anonymized form.
